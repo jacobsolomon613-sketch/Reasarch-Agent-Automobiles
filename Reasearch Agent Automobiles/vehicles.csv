@@ -1,0 +1,29 @@
+name,type,fuel,price_min,price_max,mileage,comfort,performance,travel,image
+TVS Apache RTR 160,Bike,Petrol,115000,130000,45,6,9,5,https://www.bikedekho.com/tvs/apache-rtr-160.jpeg
+Yamaha R15,Bike,Petrol,180000,200000,40,5,10,6,https://www.bikewale.com/yamaha-bikes/r15/.com/300x200?text=Yamaha+R15.jpeg
+Bajaj Pulsar NS200,Bike,Petrol,150000,170000,38,6,9,6,https://via.placeholder.com/300x200?text=Pulsar+NS200
+KTM Duke 200,Bike,Petrol,190000,210000,35,5,10,6,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/duke-200-right-front-three-quarter.jpeg
+Royal Enfield Classic 350,Bike,Petrol,190000,220000,35,8,7,9,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/classic-350-right-front-three-quarter.jpeg
+Hero Splendor Plus,Bike,Petrol,75000,85000,65,7,5,5,https://via.placeholder.com/300x200?text=Splendor
+Honda Shine,Bike,Petrol,80000,90000,60,7,6,5,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/shine-right-front-three-quarter.jpeg
+TVS Raider 125,Bike,Petrol,95000,110000,67,7,7,6,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/raider-125-right-front-three-quarter.jpeg
+Honda Activa 6G,Scooter,Petrol,75000,85000,55,9,4,3,https://imgd.aeplcdn.com/664x374/n/cw/ec/44686/activa-6g-right-front-three-quarter.jpeg
+TVS Jupiter,Scooter,Petrol,80000,90000,50,9,5,4,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/jupiter-right-front-three-quarter.jpeg
+Suzuki Access 125,Scooter,Petrol,85000,95000,52,9,6,4,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/access-125-right-front-three-quarter.jpeg
+Hero Pleasure Plus,Scooter,Petrol,70000,80000,55,8,4,3,https://via.placeholder.com/300x200?text=Pleasure+Plus
+Yamaha Fascino 125,Scooter,Petrol,80000,90000,50,8,5,4,https://imgd.aeplcdn.com/664x374/n/cw/ec/140323/fascino-125-right-front-three-quarter.jpeg
+Ola S1,Scooter,Electric,120000,140000,90,8,7,5,https://via.placeholder.com/300x200?text=Ola+S1
+Ather 450X,Scooter,Electric,130000,150000,85,8,8,5,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/ather-450x-right-front-three-quarter.jpeg
+Hyundai Creta,Car,Petrol,1100000,1800000,17,9,7,9,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/creta-right-front-three-quarter.jpeg
+Kia Seltos,Car,Petrol,1100000,1900000,17,9,7,9,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/seltos-right-front-three-quarter.jpeg
+Tata Nexon,Car,Petrol,800000,1400000,20,8,7,8,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/nexon-right-front-three-quarter.jpeg
+Tata Nexon EV,Car,Electric,1400000,1700000,30,8,7,8,https://via.placeholder.com/300x200?text=Nexon+EV
+Maruti Swift,Car,Petrol,600000,900000,22,7,6,6,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/swift-right-front-three-quarter.jpeg
+Maruti Baleno,Car,Petrol,700000,1100000,23,8,6,6,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/baleno-right-front-three-quarter.jpeg
+Honda City,Car,Petrol,1200000,1600000,18,9,7,8,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/city-right-front-three-quarter.jpeg
+Toyota Innova Crysta,Car,Diesel,1800000,2600000,15,10,7,10,https://via.placeholder.com/300x200?text=Innova
+Mahindra Thar,Car,Diesel,1400000,2000000,15,7,8,9,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/thar-right-front-three-quarter.jpeg
+Mahindra XUV700,Car,Petrol,1400000,2500000,16,9,8,10,https://via.placeholder.com/300x200?text=XUV700
+Hyundai i20,Car,Petrol,700000,1200000,20,8,6,6,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/i20-right-front-three-quarter.jpeg
+Renault Kwid,Car,Petrol,500000,700000,22,6,5,5,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/kwid-right-front-three-quarter.jpeg
+Tata Punch,Car,Petrol,600000,1000000,20,7,6,7,https://imgd.aeplcdn.com/664x374/n/cw/ec/1/punch-right-front-three-quarter.jpeg
